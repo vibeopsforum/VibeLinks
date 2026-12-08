@@ -215,6 +215,7 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 - **[CodingWithCapo](https://github.com/automateyournetwork/CodingWithCapo)** – Creating a chatGPT client with Python
 - **[ConfigurationCopilot](https://github.com/automateyournetwork/ConfigurationCopilot)** – A copilot for network configurations
 - **[infra-agent-skills](https://github.com/itential/infra-agent-skills)** – Itential's open source Agent Skills for infrastructure ops: 40 capability skills covering DNS, IPAM, firewall, change management, and upgrades across 129 vendor platforms. Indexed with the wider ecosystem at [infraagentskills.ai](https://infraagentskills.ai/)
+- **[IntentNetworkAPI](https://github.com/yzmar4real/IntentNetworkAPI)** – Intent-based network automation APIs using FastAPI and Cisco pyATS, including default-route validation
 - **[itential_agent_catalogue](https://github.com/automateyournetwork/itential_agent_catalogue)** – Working example
 - **[spec-kit](https://github.com/github/spec-kit)** – Open source toolkit from GitHub giving coding agents structured processes, templates, and documented outcomes: spec-driven development, bug fixing, and idea assessment
 - **[toad](https://github.com/automateyournetwork/toad)** *(fork)* – A unified interface for AI in your terminal.
@@ -241,6 +242,7 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 *Self-paced labs and workshop material.*
 
 - **[CiscoLive2026_VibeOpsLounge](https://github.com/automateyournetwork/CiscoLive2026_VibeOpsLounge)** – Repository for the full week of Vibe Ops Lounge content for Cisco Live US 2026 in Las Vegas
+- **[cml-ise-mcp](https://github.com/yzmar4real/cml-ise-mcp)** – A Cisco Modeling Labs proof-of-value lab for Cisco ISE MCP integration, with a reproducible topology and read-only validation workflow
 - **[NAF_AC4_Workshop](https://github.com/automateyournetwork/NAF_AC4)** – RAG Labs from AutoCon 4 in Austin
 - **[NAF_AC5_Workshop](https://github.com/automateyournetwork/NAF_AC5)** – RAG, TOON, MCP Labs from AutoCon 5 in Munich
 - **[NANOG96_Workshop](https://github.com/automateyournetwork/NANON96_Workshop)** – From RAG to MCP

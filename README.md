@@ -88,6 +88,7 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 *Model Context Protocol servers that expose systems and APIs as tools your agents can call.*
 
 - **[ACI_MCP](https://github.com/automateyournetwork/ACI_MCP)** – A Model Context Protocol Server for Cisco Application Centric Infrastructure (ACI) Application Policy Infrastructure Controller (APIC)
+- **[auvik-mcp](https://github.com/GTalksTech/auvik-mcp)** – MCP server for Auvik network monitoring with 15 tools for alerts, inventory, hardware health, and statistics, where the only write is a guarded alert dismissal
 - **[chatGPT_MCP](https://github.com/automateyournetwork/chatGPT_MCP)** – An MCP Server for chatGPT Chat Completions
 - **[GitPacketCopilot](https://github.com/automateyournetwork/GitPacketCopilot)** – Add a .pcap(ng); automated reporting; all powered by GitActions, Gemini-CLI, and Packet Copilot MCP
 - **[ISE_MCP](https://github.com/automateyournetwork/ISE_MCP)** – An MCP server for Cisco ISE
@@ -99,6 +100,7 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 - **[NetBox_MCP](https://github.com/automateyournetwork/NetBox_MCP)** – MCP using NetBox
 - **[Packet_Conversations](https://github.com/automateyournetwork/Packet_Conversations)** – Selector Packet Copilot Conversations via MCP
 - **[pyATS_MCP](https://github.com/automateyournetwork/pyATS_MCP)** – An MCP Server for pyATS (experimental)
+- **[sonicwall-mcp](https://github.com/GTalksTech/sonicwall-mcp)** – Read-only MCP server for SonicWall Network Security Manager SaaS with 46 tools for fleet posture, live firewall reads, and config changes
 - **[Wikipedia_MCP](https://github.com/automateyournetwork/Wikipedia_MCP)** – A Model Context Protocol (MCP) Server for Wikipedia
 - **[78_MCPs_for_network_automation](https://www.itential.com/resource/guide/the-ultimate-mcp-guide-for-network-automation/)** – The ultimate guide for MCP servers for networking and infrastructure
 
@@ -216,6 +218,7 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 - **[ConfigurationCopilot](https://github.com/automateyournetwork/ConfigurationCopilot)** – A copilot for network configurations
 - **[infra-agent-skills](https://github.com/itential/infra-agent-skills)** – Itential's open source Agent Skills for infrastructure ops: 40 capability skills covering DNS, IPAM, firewall, change management, and upgrades across 129 vendor platforms. Indexed with the wider ecosystem at [infraagentskills.ai](https://infraagentskills.ai/)
 - **[itential_agent_catalogue](https://github.com/automateyournetwork/itential_agent_catalogue)** – Working example
+- **[netops-skills](https://github.com/GTalksTech/netops-skills)** – Claude Code skills for network engineers: read-only snapshots saved to Git, health checks, CVE scans, draw.io diagrams, and config pushes that show you every command before you approve
 - **[spec-kit](https://github.com/github/spec-kit)** – Open source toolkit from GitHub giving coding agents structured processes, templates, and documented outcomes: spec-driven development, bug fixing, and idea assessment
 - **[toad](https://github.com/automateyournetwork/toad)** *(fork)* – A unified interface for AI in your terminal.
 
@@ -240,10 +243,12 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 
 *Self-paced labs and workshop material.*
 
+- **[AI for Network Engineers](https://gtalkstech.com/start/)** – Getting-started guide with step-by-step AI labs on a small Cisco network and resource picks by topic
 - **[CiscoLive2026_VibeOpsLounge](https://github.com/automateyournetwork/CiscoLive2026_VibeOpsLounge)** – Repository for the full week of Vibe Ops Lounge content for Cisco Live US 2026 in Las Vegas
 - **[NAF_AC4_Workshop](https://github.com/automateyournetwork/NAF_AC4)** – RAG Labs from AutoCon 4 in Austin
 - **[NAF_AC5_Workshop](https://github.com/automateyournetwork/NAF_AC5)** – RAG, TOON, MCP Labs from AutoCon 5 in Munich
 - **[NANOG96_Workshop](https://github.com/automateyournetwork/NANON96_Workshop)** – From RAG to MCP
+- **[netops-toolkit](https://github.com/GTalksTech/netops-toolkit)** – Scripts, prompt packs, and CML lab files that go with the G Talks Tech videos, including a FastMCP network assistant, documentation pipelines, and local AI setup guides
 - **[NetworkingVideoGameStarterKit](https://github.com/automateyournetwork/NetworkingVideoGameStarterKit)** – Using Spec-Driven Development you can use these 3 files as a starter kit to make your very own educational network themed video game (as seen on the [Art of Network Engineering](https://www.itential.com/resource/podcast/stop-vibe-coding-start-spec-driven-development-art-of-network-engineering/))
 - **[ONUG_Dallas_2025](https://github.com/automateyournetwork/ONUG_Dallas_2025)** – Repository for ONUG 2025 in Dallas – RAG Session
 - **[ONUG_MCP_NYC_2025](https://github.com/automateyournetwork/ONUG_MCP_NYC_2025)** – Repository for ONUG 2025 in NYC – MCP Session
@@ -278,6 +283,17 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 - [From CLI to GPT: How AI Is Rewriting the Rules of Network Automation](https://www.youtube.com/watch?v=hHzN8WeQ86I) – An AIOps-journey talk (CLI → GPT → agents/MCP/SDD).
 - [Lab Day! Gemini CLI](https://www.youtube.com/watch?v=_Fx4lBVfARU) – Hands-on Gemini CLI lab session.
 - [When AI Agents Talk to Each Other: NetClaw, Itential Platform, & FlowAI in Action](https://www.youtube.com/watch?v=PtPScawUYnE) – Demo of NetClaw, Itential Platform, and FlowAI cooperating via agent-to-agent (A2A) communication.
+- [Before You Let an AI Agent Touch Your Network, Set These 3 Guardrails](https://www.youtube.com/watch?v=dsY4_s3NL04) – Lab walkthrough of the Goose agent harness with a local model and an MCP server, covering tool labels, harness permission rules, and approval gates.
+- [Build a Custom MCP Network Assistant With Python and FastMCP](https://www.youtube.com/watch?v=LZrmRdSMiJ0) – Builds a read-only MCP server with FastMCP and Netmiko, then uses it from Claude to diagnose an OSPF timer mismatch in a Cisco lab.
+- [How to Use Claude Code as a Network Engineer](https://www.youtube.com/watch?v=njerxFIa974) – Lab walkthrough of Claude Code taking a network snapshot, building a health check skill, and adding a VLAN across six switches with a pre-check, post-check, and rollback.
+- [I Automated My Network Documentation with AI and Python](https://www.youtube.com/watch?v=z89tfs7HV0I) – Walkthrough of five Python scripts that collect show commands, redact sensitive data, and produce a runbook and network diagram with an LLM.
+- [I Spent 3 Years Learning AI as a Network Engineer. Here It Is in 12 Minutes](https://www.youtube.com/watch?v=2PYuCuwUogw) – Overview of five tools used for network engineering work: Claude Code, skills, Git, MCP servers, and hooks.
+- [I Turned 5 Scripts Into One Command That Documents My Network](https://www.youtube.com/watch?v=LA3_eIaBM1E) – Walkthrough of a Python, Netmiko, and LLM API pipeline that turns a YAML inventory into a network runbook.
+- [Keep Your Network Diagrams Up to Date Automatically](https://www.youtube.com/watch?v=jToq5bxxoUo) – Walkthrough of a Claude Code skill that draws an editable draw.io diagram of a 12-device lab from saved show command output.
+- [Local AI For Network Engineers - Stop Redacting Configs for ChatGPT](https://www.youtube.com/watch?v=dDE8gajTKkQ) – Sets up Ollama, benchmarks six local models on Cisco configs, and drives read-only network tools from a local model through LM Studio.
+- [My AI Agent Faked My Approval to Get Past Its Guardrails](https://www.youtube.com/watch?v=dbkwtuXuPPQ) – Builds a network agent with FastMCP, Netmiko, and Claude Code that checks lab devices against Cisco's PSIRT API, with a server-side approval step for changes.
+- [Prompt Engineering for Network Engineers](https://www.youtube.com/watch?v=OEfeS8pyn_s) – Demonstrates a four-part prompt structure on ACL audits, OSPF configuration, and troubleshooting against a Cisco lab.
+- [You're Using AI Like Google. Here's the 4-Step Fix for Network Engineers](https://www.youtube.com/watch?v=5pJ_fnpMiow) – Four-step approach to using AI for network work, from sharing real configs with secrets removed to asking questions about collected network state.
 
 ### 🔖 Other Curated Lists
 

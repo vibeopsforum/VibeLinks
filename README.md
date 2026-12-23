@@ -218,7 +218,7 @@ We're all figuring this out as we go. If you're not sure where to start, here ar
 - **[ConfigurationCopilot](https://github.com/automateyournetwork/ConfigurationCopilot)** – A copilot for network configurations
 - **[infra-agent-skills](https://github.com/itential/infra-agent-skills)** – Itential's open source Agent Skills for infrastructure ops: 40 capability skills covering DNS, IPAM, firewall, change management, and upgrades across 129 vendor platforms. Indexed with the wider ecosystem at [infraagentskills.ai](https://infraagentskills.ai/)
 - **[itential_agent_catalogue](https://github.com/automateyournetwork/itential_agent_catalogue)** – Working example
-- **[netops-skills](https://github.com/GTalksTech/netops-skills)** – Claude Code skills for network engineers: read-only snapshots saved to Git, health checks, CVE scans, draw.io diagrams, and config pushes that show you every command before you approve
+- **[netops-skills](https://github.com/GTalksTech/netops-skills)** – Claude Code skills for network engineers: guided setup that finds your devices, read-only snapshots saved to Git, health checks, CVE scans, draw.io diagrams, and config pushes that show you every command before you approve
 - **[spec-kit](https://github.com/github/spec-kit)** – Open source toolkit from GitHub giving coding agents structured processes, templates, and documented outcomes: spec-driven development, bug fixing, and idea assessment
 - **[toad](https://github.com/automateyournetwork/toad)** *(fork)* – A unified interface for AI in your terminal.
 
